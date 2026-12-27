@@ -8,19 +8,18 @@ The notebook also includes a practical **Calculator** mini project using functio
 
 ## Table of Contents
 
-- [Topics Covered](#-topics-covered)
-- [1. Functions with Outputs](#1-functions-with-outputs)
-- [2. Formatting Names Inside a Function](#2-formatting-names-inside-a-function)
-- [3. Returning a Value](#3-returning-a-value)
-- [4. Multiple Return Statements Early Return](#4-multiple-return-statements-early-return)
-- [5. Leap Year & Days in Month](#5-leap-year--days-in-month)
-- [6. Keyword Arguments](#6-keyword-arguments)
-- [7. Functions Inside a Dictionary](#7-functions-inside-a-dictionary)
-- [Mini Project – Calculator](#-mini-project--calculator)
-- [Key Learning](#-key-learning)
-- [Skills Practiced](#-skills-practiced)
-- [Requirements](#-requirements)
-- [Learning Goal](#-learning-goal)
+- Functions with Outputs
+- Formatting Names Inside a Function
+- Returning a Value
+- Multiple Return Statements Early Return
+- Leap Year & Days in Month
+- Keyword Arguments
+- Functions Inside a Dictionary
+- Mini Project – Calculator
+- Key Learning
+- Skills Practiced
+- Requirements
+- Learning Goal
 
 ---
 
