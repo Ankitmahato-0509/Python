@@ -362,14 +362,6 @@ Through this notebook, I practiced:
 - Jupyter Notebook / JupyterLab / VS Code
 - `art` module for the Calculator logo
 
-Install the `art` module:
-
-```bash
-pip install art
-```
-
----
-
 ## Learning Goal
 
 This notebook is part of my Python learning journey to:
